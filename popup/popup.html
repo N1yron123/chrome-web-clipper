@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Web Clipper</title><link rel="stylesheet" href="popup.css"><script type="module" src="popup.js"></script></head>
+<body><header><h1>Web Clipper</h1><p>Ваши сохранённые материалы</p></header>
+<button id="save-current" class="primary">＋ Сохранить текущую вкладку</button><p id="message" role="status" aria-live="polite"></p>
+<input id="search" type="search" placeholder="Поиск по тексту, заголовку или URL">
+<select id="filter" aria-label="Фильтр"><option value="all">Все записи</option><option value="unread">Непрочитанные</option><option value="quotes">Только цитаты</option></select>
+<main id="clips" aria-live="polite"></main><footer><button id="clear-read">Очистить прочитанные</button><button id="export">Экспорт JSON</button><button id="options">Настройки</button></footer></body></html>
